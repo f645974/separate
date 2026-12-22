@@ -1,0 +1,23 @@
+
+body {
+    margin: 0;
+    background: #080b0d;
+    scrollbar-width: none;
+  }
+  
+  body::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .page {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+  }
+  
+ 
+
+ 
+    .page img.webp {
+      position: absolute;
+    }
